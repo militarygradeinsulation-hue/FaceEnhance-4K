@@ -1,0 +1,8 @@
+{
+  "name": "FaceEnhance 4K",
+  "description": "Aetheris forensic 4K facial reconstruction and multi-image AI synthesis engine powered by Gemini 3 Pro.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

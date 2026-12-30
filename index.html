@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AETHERIS // Forensic Reconstruction & Multi-Image Synthesis</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              aetheris: {
+                deep: '#000000',
+                card: '#0A0A0A',
+                surface: '#111111',
+                steel: '#3A4750',
+                steelLight: '#52616d',
+                gold: '#FFD700',
+                goldHover: '#f5cc00',
+                goldMuted: 'rgba(255, 215, 0, 0.12)',
+                chaos: '#CC0000',
+                chaosHover: '#b30000',
+                chaosMuted: 'rgba(204, 0, 0, 0.15)',
+              }
+            },
+            fontFamily: {
+              slab: ['"Roboto Slab"', 'serif'],
+              sans: ['"Roboto"', 'sans-serif'],
+            }
+          }
+        }
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@400;600;700;800;900&family=Roboto:wght@300;400;500;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+      body {
+        font-family: 'Roboto', sans-serif;
+        background-color: #000000;
+        color: #E2E8F0;
+      }
+      h1, h2, h3, .font-heading {
+        font-family: 'Roboto Slab', serif;
+      }
+      .font-mono-tech {
+        font-family: 'JetBrains Mono', monospace;
+      }
+      /* Custom scanline / forensic grid background */
+      .forensic-grid {
+        background-image: 
+          linear-gradient(to right, rgba(58, 71, 80, 0.12) 1px, transparent 1px),
+          linear-gradient(to bottom, rgba(58, 71, 80, 0.12) 1px, transparent 1px);
+        background-size: 32px 32px;
+      }
+      .glow-gold {
+        box-shadow: 0 0 25px rgba(255, 215, 0, 0.25);
+      }
+      .glow-red {
+        box-shadow: 0 0 25px rgba(204, 0, 0, 0.3);
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.4",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react-dom": "https://esm.sh/react-dom@^19.2.4",
+    "react-dom/client": "https://esm.sh/react-dom@^19.2.4/client",
+    "@google/genai": "https://esm.sh/@google/genai@^1.39.0",
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/"
+  }
+}
+</script>
+</head>
+  <body class="bg-[#000000] text-slate-200 min-h-screen forensic-grid">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,2 @@
+Status: 200
+Response starts with: {"resultUrl":"data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/6xjISlAAAQAAAAEAABi+anVtYgAAAB5qdW1kYzJwYQARABCAAACqADibcQNjMnBhAAAAGJhqdW1iAAAAR2p1b
